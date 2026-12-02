@@ -20,5 +20,5 @@ group :development do
   gem 'rubocop-rake', '>= 0.6'
   gem 'rubocop-rspec'
   gem 'vcr'
-  gem 'webmock', '~> 3.18'
+  gem 'webmock', '~> 4.0'
 end
